@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#10243a">
     <title>About CASOR Nigeria</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
     <style>
         /* Small page-specific additions; the shared stylesheet controls the main design. */
         .page-content.about-content {
@@ -38,7 +38,7 @@
     </style>
 </head>
 <body>
-<header><nav class="navbar"><div class="logo-box"><a href="index.html"><img src="images/casor-logo.jpg" data-default-logo="images/casor-logo.jpg" alt="CASOR Logo"></a><div><h1>CASOR NIGERIA</h1><p>Christ Ambassadors Students Outreach</p></div></div><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="ministries.html">Ministries</a></li><li><a href="events.html">Events</a></li>
+<header><nav class="navbar"><div class="logo-box"><a href="index.html"><img src="casor-logo.jpg" data-default-logo="casor-logo.jpg" alt="CASOR Logo"></a><div><h1>CASOR NIGERIA</h1><p>Christ Ambassadors Students Outreach</p></div></div><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="ministries.html">Ministries</a></li><li><a href="events.html">Events</a></li>
   
 </ul></nav></header>
 
@@ -54,7 +54,7 @@
     </main>
     <div class="photo-modal" id="founderPhotoModal" role="dialog" aria-modal="true"><button type="button" id="closeFounderPhoto">Close</button><img id="founderLargePhoto" alt="Founder portrait"><a id="downloadFounderPhoto" download="casor-founder-photo.jpg" style="color:#fff">Download photo</a></div>
 
-    <script src="js/app.js"></script>
+    <script src="app.js"></script>
     <script>
         const API_URL = 'https://script.google.com/macros/s/AKfycbx2D283XPez04vyGjzXqMgcxRHy6McfP7JOe7x4Hus_40po1HHSxytcJxTg0cLF66rP/exec';
 
@@ -104,7 +104,7 @@
                     const founderVisible=f.visible!==false && String(f.visible).toLowerCase()!=='false';
                     founderBox.hidden=!founderVisible;
                     if(founderVisible){
-                        founderBox.innerHTML='<article class="founder-card">'+(p.imageUrl?'<img id="founderThumb" src="'+esc(p.imageUrl)+'" alt="Founder portrait">':'<img id="founderThumb" src="images/casor-logo.jpg" alt="CASOR Founder profile placeholder">')+'<div><h2>'+esc(p.name)+'</h2>'+(p.designation?'<p class="founder-designation">'+esc(p.designation)+'</p>':'')+(p.quote?'<p class="founder-quote"><em>“'+esc(p.quote)+'”</em></p>':'')+'<button type="button" id="founderSeeMore">See more</button><div class="founder-more" id="founderBio">'+(p.dateOfBirth?'<p><strong>Date of birth:</strong> '+esc(p.dateOfBirth)+'</p>':'')+(p.foundingYear?'<p><strong>Year CASOR was founded:</strong> '+esc(p.foundingYear)+'</p>':'')+'<p>'+esc(p.bio||'')+'</p></div></div></article>';
+                        founderBox.innerHTML='<article class="founder-card">'+(p.imageUrl?'<img id="founderThumb" src="'+esc(p.imageUrl)+'" alt="Founder portrait">':'<img id="founderThumb" src="casor-logo.jpg" alt="CASOR Founder profile placeholder">')+'<div><h2>'+esc(p.name)+'</h2>'+(p.designation?'<p class="founder-designation">'+esc(p.designation)+'</p>':'')+(p.quote?'<p class="founder-quote"><em>“'+esc(p.quote)+'”</em></p>':'')+'<button type="button" id="founderSeeMore">See more</button><div class="founder-more" id="founderBio">'+(p.dateOfBirth?'<p><strong>Date of birth:</strong> '+esc(p.dateOfBirth)+'</p>':'')+(p.foundingYear?'<p><strong>Year CASOR was founded:</strong> '+esc(p.foundingYear)+'</p>':'')+'<p>'+esc(p.bio||'')+'</p></div></div></article>';
                         document.getElementById('founderSeeMore').addEventListener('click',()=>{const b=document.getElementById('founderBio');b.classList.toggle('open');document.getElementById('founderSeeMore').textContent=b.classList.contains('open')?'See less':'See more'});
                         const im=document.getElementById('founderThumb');
                         if(im)im.addEventListener('click',()=>{document.getElementById('founderLargePhoto').src=p.imageUrl;document.getElementById('downloadFounderPhoto').href=p.imageUrl;document.getElementById('founderPhotoModal').classList.add('open')});
