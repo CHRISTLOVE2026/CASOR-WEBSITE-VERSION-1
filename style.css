@@ -2,13 +2,13 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, sans-serif;
 }
 
 body{
     background:#0f172a;
     color:white;
     line-height:1.6;
+    font-family:'Trebuchet MS','Segoe UI',Arial,sans-serif;
 }
 
 .navbar{
@@ -57,7 +57,7 @@ body{
     align-items:center;
     text-align:center;
     padding:40px;
-    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), var(--casor-hero-logo, url('../images/casor-logo.jpg'));
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), var(--casor-hero-logo, url('casor-logo.jpg'));
     background-size:cover;
     background-position:center;
 }
@@ -183,3 +183,6 @@ footer{
 /* CASOR logo: offline image-folder default, replaced by the database logo when available. */
 :root{--casor-hero-logo:url('../images/casor-logo.jpg')}
 .hero{background-image:linear-gradient(rgba(0,0,0,.70),rgba(0,0,0,.70)),var(--casor-hero-logo);background-size:cover;background-position:center;background-repeat:no-repeat}
+
+/* CASOR typography: familiar, readable lettering without a generic template font. */
+button,input,select,textarea{font:inherit}
